@@ -64,7 +64,7 @@ export const ScrollIndicator: React.FC = () => {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -20 }}
             transition={{ duration: 0.5 }}
-            className="fixed left-6 top-1/2 -translate-y-1/2 z-[50] hidden lg:flex flex-col gap-4 items-center"
+            className="fixed left-3.5 top-1/2 -translate-y-1/2 z-[50] hidden lg:flex flex-col gap-4 items-center"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.href;
@@ -72,7 +72,7 @@ export const ScrollIndicator: React.FC = () => {
               <div key={item.label} className="relative group flex items-center">
                 {/* Tooltip on hover */}
                 <span 
-                    className={`absolute left-8 text-[10px] uppercase tracking-widest text-white transition-all duration-300 whitespace-nowrap bg-black/50 backdrop-blur-md px-2 py-1 rounded border border-white/10 ${
+                    className={`absolute left-5 text-[9px] uppercase tracking-[0.14em] text-white/90 transition-all duration-300 whitespace-nowrap bg-[#050505]/80 backdrop-blur-md px-1.5 py-0.5 rounded border border-white/10 pointer-events-none ${
                         isActive ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0'
                     }`}
                 >

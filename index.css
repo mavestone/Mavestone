@@ -214,3 +214,12 @@ h1, h2, h3, h4, h5, h6, .font-manrope {
   animation: animateGrain 0.7s steps(10) infinite;
   will-change: transform;
 }
+
+/* Seamless Topographic Contour Line Pattern for dark photo-less surfaces */
+.bg-topo {
+  background-image: url('/assets/topo-pattern.svg');
+  background-repeat: repeat;
+  background-size: 760px 760px;
+  background-position: center top;
+}
+

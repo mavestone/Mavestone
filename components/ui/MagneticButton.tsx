@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 interface MagneticButtonProps {
   children: React.ReactNode;
   onClick?: (e: React.MouseEvent<HTMLButtonElement>) => void;
-  variant?: 'primary' | 'secondary' | 'glass';
+  variant?: 'primary' | 'secondary' | 'glass' | 'goldOutline';
   className?: string;
 }
 
@@ -36,7 +36,8 @@ export const MagneticButton: React.FC<MagneticButtonProps> = ({
   const variants = {
     primary: "bg-white text-black hover:bg-gray-200",
     secondary: "bg-transparent border border-white/20 text-white hover:border-white/50 hover:bg-white/5",
-    glass: "bg-white/10 backdrop-blur-md border border-white/10 text-white hover:bg-white/20"
+    glass: "bg-white/10 backdrop-blur-md border border-white/10 text-white hover:bg-white/20",
+    goldOutline: "bg-[#C9A96E]/[0.06] border border-[#C9A96E]/65 text-[#DEC07E] hover:bg-[#C9A96E] hover:text-[#050505] hover:border-[#C9A96E]"
   };
 
   return (

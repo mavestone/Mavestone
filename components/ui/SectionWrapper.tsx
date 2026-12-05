@@ -22,7 +22,7 @@ export const SectionWrapper: React.FC<SectionWrapperProps> = ({ children, classN
         initial={{ opacity: 0, y: 50 }}
         animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-        className="max-w-7xl mx-auto"
+        className="max-w-7xl mx-auto relative z-10"
       >
         {children}
       </motion.div>

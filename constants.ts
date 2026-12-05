@@ -1,5 +1,6 @@
 
 import { Film, Short, NavItem, InProductionData, ProjectHeroConfig, HiringData, Testimonial, FieldNote } from './types';
+import liamDirectorPortrait from './src/assets/images/liam_director_portrait_1796506425898.jpg';
 
 export const HIRING_DATA: HiringData = {
   titleLine1: "I'm hiring a",
@@ -43,8 +44,8 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Contact', href: '#contact' },
 ];
 
-// High-end cinematic portrait of a creator in a vast landscape (matches drone pilot vibe)
-export const LIAM_PORTRAIT = "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1000&auto=format&fit=crop"; 
+// Monochrome mid-shoot portrait of Liam Leslie
+export const LIAM_PORTRAIT = liamDirectorPortrait; 
 
 export const DEFAULT_FIELD_NOTES: FieldNote[] = [
   { n: "01", label: "Alps", text: "Nearly fell off a mountain in the Alps.", image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop" },

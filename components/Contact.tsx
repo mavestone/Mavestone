@@ -11,7 +11,7 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
 
 export const Contact: React.FC = () => {
   return (
-    <SectionWrapper id="contact" className="mb-12 md:mb-24">
+    <SectionWrapper id="contact" className="pb-12 md:pb-20">
       <div className="w-full max-w-4xl mx-auto bg-[#0A0A0A] backdrop-blur-3xl border border-white/5 rounded-[2.5rem] md:rounded-[3.5rem] p-8 sm:p-12 md:p-16 overflow-hidden relative shadow-2xl text-center">
         <div className="absolute top-0 right-1/2 w-[500px] h-[500px] bg-white/[0.02] rounded-full blur-[120px] pointer-events-none -translate-y-1/2 translate-x-1/2"></div>
         

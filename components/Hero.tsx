@@ -108,19 +108,8 @@ export const Hero: React.FC = () => {
       </motion.div>
 
       {/* Main Hero Content */}
-      <div className="relative z-20 container px-4 md:px-6 mx-auto flex flex-col items-center text-center pt-20 md:pt-24 pointer-events-none">
+      <div className="relative z-20 container px-4 md:px-6 mx-auto flex flex-col items-center text-center pt-12 md:pt-16 pointer-events-none">
         <div className="max-w-4xl pointer-events-auto">
-            <motion.div 
-                initial={{ opacity: 0, y: 20 }} 
-                animate={{ opacity: 1, y: 0 }} 
-                transition={{ duration: 1, delay: 1.5 }}
-                className="mb-6 md:mb-8"
-            >
-                <span className="px-4 py-2 md:px-5 md:py-2.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl text-[9px] md:text-xs font-black text-white uppercase tracking-[0.3em] md:tracking-[0.4em] shadow-2xl">
-                    Cinematic Creative Studio
-                </span>
-            </motion.div>
-            
             <motion.h1 
                 variants={titleVariants} 
                 initial="hidden" 
@@ -161,11 +150,6 @@ export const Hero: React.FC = () => {
             </MagneticButton>
           </motion.div>
         </div>
-      </div>
-
-      <div className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 text-white/30 pointer-events-none">
-        <div className="w-[1px] h-10 md:h-14 bg-gradient-to-b from-transparent via-white/20 to-transparent"></div>
-        <span className="text-[9px] uppercase tracking-[0.5em] font-black">Scroll</span>
       </div>
     </div>
   );

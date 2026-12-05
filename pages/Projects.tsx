@@ -251,8 +251,11 @@ export const Projects: React.FC = () => {
             </div>
         </div>
 
-        {/* CAROUSEL ROWS */}
-        <div className="relative z-20 -mt-10 md:-mt-20 pb-24 space-y-12 w-full overflow-hidden">
+        {/* CAROUSEL ROWS & FOOTER CONTINUOUS TOPO CANVAS */}
+        <div className="relative z-20 -mt-10 md:-mt-20 w-full overflow-hidden">
+            <div className="absolute inset-x-0 top-12 md:top-20 bottom-0 bg-topo pointer-events-none opacity-80 z-0" aria-hidden="true" />
+            <div className="absolute inset-x-0 top-12 md:top-20 h-24 bg-gradient-to-b from-[#050505] to-transparent pointer-events-none z-0" aria-hidden="true" />
+            <div className="relative z-10 pb-24 space-y-12">
             {/* Row 1: Selected Works (Feature Films) */}
             <ProjectCarousel 
                 title="Selected Works" 
@@ -317,9 +320,9 @@ export const Projects: React.FC = () => {
                     </div>
                 </div>
             </div>
+            </div>
+            <Footer transparentBg />
         </div>
-
-        <Footer />
     </div>
   );
 };

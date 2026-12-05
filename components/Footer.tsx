@@ -16,7 +16,7 @@ const TikTokIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-export const Footer: React.FC = () => {
+export const Footer: React.FC<{ transparentBg?: boolean }> = ({ transparentBg = false }) => {
 
   const socialLinks = [
     { href: "https://www.instagram.com/mavestonemedia", icon: <Instagram size={20} />, label: "Instagram" },
@@ -27,8 +27,9 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="w-full py-12 border-t border-white/5 bg-black text-center relative z-10">
-      <div className="container mx-auto px-6 flex flex-col items-center">
+    <footer className={`w-full py-12 border-t border-white/5 ${transparentBg ? 'bg-transparent' : 'bg-black'} text-center relative z-10 overflow-hidden`}>
+      {!transparentBg && <div className="absolute inset-0 bg-topo pointer-events-none opacity-80" aria-hidden="true" />}
+      <div className="container mx-auto px-6 flex flex-col items-center relative z-10">
         <h3 className="text-2xl font-bold tracking-tighter text-white mb-8">Mavestone.</h3>
         
         <div className="flex gap-8 mb-8 items-center">

@@ -87,7 +87,7 @@ export const Shorts: React.FC = () => {
   };
 
   return (
-    <SectionWrapper id="shorts" className="bg-soft-black/50">
+    <SectionWrapper id="shorts">
       <div className="mb-8 md:mb-16 text-left md:text-center max-w-3xl mx-auto px-4">
         <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white mb-3 md:mb-4">Scroll Stopping Shorts</h2>
         <p className="text-gray-400 font-medium text-sm md:text-xl tracking-tight">Crafting high-impact narratives for the vertical format.</p>

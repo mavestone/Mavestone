@@ -189,6 +189,7 @@ export const ClientPortalPage: React.FC = () => {
 
   return (
     <div className={`min-h-screen ${styles.bg} ${styles.text} relative overflow-hidden selection:bg-[#C9A96E]/20 selection:text-black`}>
+      {isDark && <div className="fixed inset-0 bg-topo pointer-events-none opacity-75 z-0" aria-hidden="true" />}
       {/* Dynamic grain overlay for premium organic film texture */}
       <div className={`fixed inset-[-80px] pointer-events-none ${styles.grainOpacity} ${styles.grainBlend} bg-repeat z-50 bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22140%22 height=%22140%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%222%22/></filter><rect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22/></svg>')] bg-[size:160px_160px] animate-[noise_1.6s_steps(3)_infinite]`}></div>
 

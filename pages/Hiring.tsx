@@ -175,6 +175,7 @@ export const Hiring: React.FC = () => {
       ` }} />
 
       <div style={{ position: 'relative', background: '#0B0B0C', color: '#ECE7DD', fontFamily: "'Archivo', sans-serif", WebkitFontSmoothing: 'antialiased', overflow: 'hidden' }}>
+        <div className="absolute inset-0 bg-topo pointer-events-none opacity-75" aria-hidden="true" />
 
         {/* film grain */}
         <div style={{ position: 'fixed', inset: '-80px', zIndex: 9000, pointerEvents: 'none', opacity: 0.045, mixBlendMode: 'screen', backgroundImage: "url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"140\" height=\"140\"><filter id=\"n\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.85\" numOctaves=\"2\"/></filter><rect width=\"100%25\" height=\"100%25\" filter=\"url(%23n)\"/></svg>')", backgroundSize: '160px 160px', animation: 'grainShift 1.6s steps(3) infinite' }}></div>
